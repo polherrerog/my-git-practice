@@ -1,1 +1,5 @@
+ HEAD
 Text modified by Master branch
+
+Text modified by Feature A
+ feature-A
